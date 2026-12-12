@@ -1,0 +1,22 @@
+{
+  "name": "brainception-antigravity-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "metadata": {
+    "description": "Brainception neurosymbolic metacognition plugin for Antigravity and Codex.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "brainception",
+      "source": "./",
+      "description": "Think about how you think. Then do something about it. Observable trace monitoring, ECE/Brier calibration, and strategy switching.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "skills": [
+        "./skills/brainception"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "brainception",
+  "version": "1.0.0",
+  "description": "Neurosymbolic metacognition and selective-prediction monitor for AI agents.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/himanshu5trpth/brainception",
+  "repository": "https://github.com/himanshu5trpth/brainception",
+  "keywords": [
+    "neurosymbolic-ai",
+    "metacognition",
+    "calibration",
+    "selective-prediction",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "brainception": {
+      "command": "brainception",
+      "args": ["mcp"]
+    }
+  }
+}

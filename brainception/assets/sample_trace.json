@@ -1,0 +1,19 @@
+{
+  "episode_id": "demo-auth-stall",
+  "note": "Canonical fixture mirrors skills/brainception/assets/sample_trace.json",
+  "events": [
+    {
+      "step": 1,
+      "tool": "pytest",
+      "command": "pytest tests/test_auth.py -q",
+      "exit_code": 1,
+      "state_hash": "7f83b1657ff1fc53b92dc18148a1d65dfc2d4b1fa3d677284addd200126d9069",
+      "schema_ok": true,
+      "evidence_coverage": 0.3,
+      "tokens_used": 1450,
+      "duration_ms": 820,
+      "confidence": 0.88,
+      "outcome_verified": false
+    }
+  ]
+}

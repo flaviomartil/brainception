@@ -1,0 +1,28 @@
+{
+  "name": "brainception-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "metadata": {
+    "description": "Brainception neurosymbolic metacognition plugin for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "brainception",
+      "source": "./",
+      "description": "Observable object-level trace monitor, Confidence Trap calibration, and fuzzy/EV strategy switching.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Himanshu Tripathi"
+      },
+      "license": "MIT",
+      "keywords": [
+        "metacognition",
+        "calibration",
+        "neurosymbolic-ai",
+        "selective-prediction"
+      ]
+    }
+  ]
+}

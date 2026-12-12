@@ -1,0 +1,23 @@
+$ brainception --version
+brainception 1.0.0
+
+$ brainception --no-color doctor
+Brainception Doctor v1.0.0 — HEALTHY
+  Python      : 3.11.18 (stdlib-only core: OK)
+  SQLite WAL  : OK
+  Safety Mode : read-only default + SHA-256 ActionIntent
+  Workspace   : C:\Users\himan\PycharmProjects\Here I make my Skills\brainception\brainception
+  Diagnosis   : Your metacognition engine is awake and mildly judgmental.
+
+$ brainception --no-color --dry-run demo
+BRAINCEPTION [demo-auth-stall] — Think about how you think. Then do something about it.
+--------------------------------------------------------------------------
+Object Monitor : CRITICAL | steps=4 | fail_rate=100% | stalled_diffs=3 | cycle=True | tokens=6260
+  - [CRITICAL] STATE_STALL: State hash unchanged across 3 consecutive transitions.
+  - [CRITICAL] ACTION_CYCLE: Repeating action cycle detected (period=1): pytest:pytest tests/test_auth.py -q:rc=1
+  - [WARNING] LOW_EVIDENCE: Mean evidence coverage is 0.23 (< 0.50 threshold).
+Calibration    : CONFIDENCE TRAP | ECE=0.9150 | Brier=0.8377 (Rel=0.8376, Res=0.0000, Unc=0.0000) | gap=+0.9150
+Meta Policy    : SWITCH_STRATEGY (conf=0.90, fuzzy_urgency=0.840, rule=RULE_2A_STALL_OR_CYCLE_SWITCH)
+  Rationale    : Detected 3 stalled state transitions and failure rate 100% (fuzzy urgency=0.84); switching away from failing loop.
+Replay Bench   : fixed-retry=13510 tok (8 steps, resolved=False) vs brainception=6023 tok (5 steps, resolved=True)
+  Budget Saved : 7487 tokens (55.4%)
