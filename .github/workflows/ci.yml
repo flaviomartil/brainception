@@ -25,5 +25,6 @@ jobs:
           PYTHONPATH=src python -m brainception_cli --version
           PYTHONPATH=src python -m brainception_cli --no-color doctor
           PYTHONPATH=src python -m brainception_cli --no-color --dry-run demo
-          PYTHONPATH=src python -m brainception_cli demo --format html --output /tmp/dossier.html
+          PYTHONPATH=src python -m brainception_cli demo --format html --output dossier.html
+          rm -f dossier.html
           echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}' | PYTHONPATH=src python -m brainception_cli mcp --once
